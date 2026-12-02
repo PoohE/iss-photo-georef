@@ -1,0 +1,21 @@
+{
+  "_comment": "Search regions (lon0, lat0, lon1, lat1, WGS84) and caption keywords (Russian, lower case, matched as substrings). 'wide' bounds the search when the caption names no region.",
+  "regions": {
+    "issyk": [75.8, 41.55, 79.1, 43.15],
+    "inylchek": [78.5, 41.2, 80.7, 42.6],
+    "west": [71.3, 40.1, 73.9, 42.8],
+    "bishkek": [73.7, 42.3, 76.3, 43.2],
+    "pamir": [72.0, 39.2, 74.6, 40.0]
+  },
+  "keywords": [
+    ["иныльч", "inylchek"], ["победы", "inylchek"], ["семенов", "inylchek"], ["кокшаал", "inylchek"],
+    ["ц. тянь", "inylchek"], ["центральный тянь", "inylchek"],
+    ["иссык", "issyk"], ["барскоон", "issyk"], ["чок", "issyk"], ["балыкч", "issyk"], ["долинка", "issyk"],
+    ["ак-терек", "issyk"], ["терскей", "issyk"], ["кунгей", "issyk"],
+    ["токтогул", "west"], ["андижан", "west"], ["папан", "west"], ["кировск", "west"], ["талас", "west"],
+    ["кызыл адыр", "west"],
+    ["бишкек", "bishkek"], ["боомск", "bishkek"], ["киргизский хр", "bishkek"],
+    ["заалай", "pamir"], ["памир", "pamir"]
+  ],
+  "wide": [68.0, 38.5, 81.8, 44.6]
+}

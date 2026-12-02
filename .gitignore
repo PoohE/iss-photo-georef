@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+*.key
+*.pem
+*_token.txt
+tiles-cache/
+*.tle
+*.jsonl
+*.geojson
+!examples/*.geojson
+check*/
+photos/
+data/
+output/
